@@ -75,13 +75,13 @@ https://app.diagrams.net/?libs=general;uml#
 
 **Online Python Editors:**<br>
 https://onecompiler.com/<br>
-https://www.onlinegdb.com/
+<https://www.onlinegdb.com/>
 
 **Python Study Material Links:**<br>
 **Python for you and me:** https://pymbook.readthedocs.io/en/latest/<br>
 **Python Practice Book:** https://anandology.com/python-practice-book/index.html<br>
 **Learn Python Programming (programmiz.com):** https://www.programiz.com/python-programming<br>
-**Learn Python Programming (data-flair):** https://data-flair.training/blogs/python-tutorial/
+**Learn Python Programming (data-flair):** <https://data-flair.training/blogs/python-tutorial/>
 
 **NumPy Tutorial Link:** https://numpy.org/doc/stable/user/quickstart.html<br>
 **Pandas Tutorial Link:** https://pandas.pydata.org/pandas-docs/stable/getting_started/tutorials.html<br>
@@ -94,7 +94,7 @@ https://www.onlinegdb.com/
 
 
 **HTML Color Codes:**<br>
-https://htmlcolorcodes.com/
+<https://htmlcolorcodes.com/>
 
 **HTML Text Tutorial Link:**<br>
 https://www.w3schools.com/html/default.asp
@@ -472,35 +472,27 @@ This function takes three non-keyword arguments and two keyword arguments, and p
 <hr>
 
 ### What are the features of functional programming?
-Functional programming is a programming paradigm that emphasizes the use of functions to solve problems. Here are some of the key features of functional programming:
-
-* **Functions as First-Class Citizens:** In functional programming, functions are treated as first-class citizens (or also called first-class objects), which means they can be assigned to variables, passed as arguments to other functions, and returned as values from functions.
-
-* **Immutable Data:** Functional programming languages discourage or prohibit the changing of state or mutable data. Instead, they emphasize the use of immutable data structures that don't change during the program execution.
-
-* **Pure Functions:** Pure functions are functions that do not have any side effects and return the same output for the same input every time. Pure functions are free from any external dependencies or state changes, making them easier to test and reason about.
-
-* **Higher-Order Functions:** Functional programming languages often have support for higher-order functions, which are functions that can take other functions as arguments or return functions as values. Higher-order functions can be used to create abstractions and solve problems in a more concise way.
-
-* **Recursion:** Functional programming languages typically use recursion as a primary means of iteration. Instead of using loops to iterate through data, functions are called recursively with new input until a base case is reached.
-
-* **Lazy Evaluation:** Lazy evaluation is a feature of some functional programming languages where expressions are only evaluated when needed, rather than eagerly evaluated at the time they are defined. This can lead to improved performance and more efficient use of resources.
-
-* **Declarative Style:** Functional programming languages encourage a declarative programming style where programs are written as a series of expressions that describe what the program should do, rather than how to do it. This can make programs easier to read and understand.
+Functional programming is a programming paradigm that emphasizes the use of functions to solve problems. Here are some of the key features of functional programming: <br>
+* **Functions as First-Class Citizens:** In functional programming, functions are treated as first-class citizens (or also called first-class objects), which means they can be assigned to variables, passed as arguments to other functions, and returned as values from functions. <br>
+* **Immutable Data:** Functional programming languages discourage or prohibit the changing of state or mutable data. Instead, they emphasize the use of immutable data structures that don't change during the program execution. <br>
+* **Pure Functions:** Pure functions are functions that do not have any side effects and return the same output for the same input every time. Pure functions are free from any external dependencies or state changes, making them easier to test and reason about. <br>
+* **Higher-Order Functions:** Functional programming languages often have support for higher-order functions, which are functions that can take other functions as arguments or return functions as values. Higher-order functions can be used to create abstractions and solve problems in a more concise way. <br>
+* **Recursion:** Functional programming languages typically use recursion as a primary means of iteration. Instead of using loops to iterate through data, functions are called recursively with new input until a base case is reached. <br>
+* **Lazy Evaluation:** Lazy evaluation is a feature of some functional programming languages where expressions are only evaluated when needed, rather than eagerly evaluated at the time they are defined. This can lead to improved performance and more efficient use of resources. <br>
+* **Declarative Style:** Functional programming languages encourage a declarative programming style where programs are written as a series of expressions that describe what the program should do, rather than how to do it. This can make programs easier to read and understand. <br>
 
 ### What are the features of lambda function in Python?
-In Python programming, a lambda function is a small anonymous function that can have any number of arguments, but can only have one expression. The expression is evaluated and returned as the function result. Lambda functions are commonly used in combination with higher-order functions such as map(), filter(), and reduce().
-
-Some of the properties of lambda functions in Python programming include:
-* **Anonymous:** Lambda functions are anonymous, meaning they do not have a name like regular functions. They are defined using the keyword "lambda" followed by the arguments and the expression.
-* **Single Expression:** A lambda function can only contain a single expression that is evaluated and returned as the function result. This means that it cannot contain multiple statements or control flow structures.
-* **Concise:** Lambda functions are concise and can be defined in a single line of code. This makes them useful for defining simple functions on-the-fly.
-* **Immutable:** Lambda functions are immutable, meaning they cannot be modified once defined. This means that you cannot change the behavior of a lambda function after it has been defined.
-* **Higher-order Functions:** Lambda functions are often used in combination with higher-order functions such as map(), filter(), and reduce(). These functions take other functions as arguments and return new functions as results.
-* **Memory-efficient:** Lambda functions are memory-efficient since they are defined on-the-fly and do not require a separate function definition. This can be useful when working with large data sets or when memory usage is a concern.
-* **One-Liners:** Lambda functions are often used for simple, one-liner operations such as filtering, sorting, or mapping data.
-* **Functional Programming:** Lambda functions are a key feature of functional programming in Python, allowing for higher-order functions and other functional programming techniques.
-* **Variables:** Lambda functions can use variables from the enclosing scope, which can be useful in some cases. However, this can lead to unexpected behavior if not used carefully.
+In Python programming, a lambda function is a small anonymous function that can have any number of arguments, but can only have one expression. The expression is evaluated and returned as the function result. Lambda functions are commonly used in combination with higher-order functions such as map(), filter(), and reduce(). <br>
+Some of the properties of lambda functions in Python programming include: <br>
+* **Anonymous:** Lambda functions are anonymous, meaning they do not have a name like regular functions. They are defined using the keyword "lambda" followed by the arguments and the expression. <br>
+* **Single Expression:** A lambda function can only contain a single expression that is evaluated and returned as the function result. This means that it cannot contain multiple statements or control flow structures. <br>
+* **Concise:** Lambda functions are concise and can be defined in a single line of code. This makes them useful for defining simple functions on-the-fly. <br>
+* **Immutable:** Lambda functions are immutable, meaning they cannot be modified once defined. This means that you cannot change the behavior of a lambda function after it has been defined. <br>
+* **Higher-order Functions:** Lambda functions are often used in combination with higher-order functions such as map(), filter(), and reduce(). These functions take other functions as arguments and return new functions as results. <br>
+* **Memory-efficient:** Lambda functions are memory-efficient since they are defined on-the-fly and do not require a separate function definition. This can be useful when working with large data sets or when memory usage is a concern. <br>
+* **One-Liners:** Lambda functions are often used for simple, one-liner operations such as filtering, sorting, or mapping data. <br>
+* **Functional Programming:** Lambda functions are a key feature of functional programming in Python, allowing for higher-order functions and other functional programming techniques. <br>
+* **Variables:** Lambda functions can use variables from the enclosing scope, which can be useful in some cases. However, this can lead to unexpected behavior if not used carefully. <br>
 
 ### How to use lambda functions in Python?
 A lambda function is a small, anonymous function in Python that can be defined without a name. It is also called a lambda expression or a lambda abstraction.
