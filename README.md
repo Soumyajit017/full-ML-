@@ -41,6 +41,7 @@
 <hr>
 
 * **COMS Day-31 - Video Link (Hand-written Character Recognition):** https://tinyurl.com/5n74ys2x
+* **COMS Day-32 - Video Link (Gradient Descent For Neural Network (Theory)):** 
 
 <hr>
 
