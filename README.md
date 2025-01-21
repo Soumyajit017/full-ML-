@@ -1,7 +1,8 @@
 # COMS-Class_XI_and_XII_AI_New-Syllabus
 
 **MS-Teams Meeting Link for all Sessions:** https://tinyurl.com/ynbtjzcc<br>
-**GitHub Link for all Classwork Files:** https://github.com/toarnabtrainer/COMS-Class_XI_and_XII_AI_New-Syllabus<br>
+**BitBucket Link for all Classwork Files:** https://bitbucket.org/toarnabtrainer/coms-class_xi_and_xii_ai_new-syllabus/src/main <br>
+
 <hr>
 
 ### Class Video Youtube Links:
@@ -41,7 +42,8 @@
 <hr>
 
 * **COMS Day-31 - Video Link (Hand-written Character Recognition):** https://tinyurl.com/5n74ys2x
-* **COMS Day-32 - Video Link (Gradient Descent For Neural Network (Theory)):** 
+* **COMS Day-32 - Video Link (Gradient Descent For Neural Network (Theory)):** https://tinyurl.com/447mwzf4
+* **COMS Day-33 - Video Link ():** 
 
 <hr>
 
