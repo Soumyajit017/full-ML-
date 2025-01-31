@@ -43,7 +43,7 @@
 
 * **COMS Day-31 - Video Link (Hand-written Character Recognition):** https://tinyurl.com/5n74ys2x
 * **COMS Day-32 - Video Link (Gradient Descent For Neural Network (Theory)):** https://tinyurl.com/447mwzf4
-* **COMS Day-33 - Video Link ():** 
+* **COMS Day-33 - Video Link (Gradient Descent Implementation using Python):** 
 
 <hr>
 
