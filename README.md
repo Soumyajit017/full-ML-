@@ -46,6 +46,7 @@
 * **COMS Day-33 - Video Link (Gradient Descent Implementation using Python):** https://tinyurl.com/3c9b2t7a
 * **COMS Day-34 - Video Link (BGD, MBGD, SGD Concepts):** <https://tinyurl.com/yctfpmt4>
 * **COMS Day-35 - Video Link (How to Work with Colab and External Data):** <https://tinyurl.com/3zcxckm3>
+* **COMS Day-36 - Video Link (Chain Rule):**
 
 <hr>
 
