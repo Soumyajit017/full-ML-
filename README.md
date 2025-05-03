@@ -47,7 +47,8 @@
 * **COMS Day-34 - Video Link (BGD, MBGD, SGD Concepts):** <https://tinyurl.com/yctfpmt4>
 * **COMS Day-35 - Video Link (How to Work with Colab and External Data):** <https://tinyurl.com/3zcxckm3>
 * **COMS Day-36 - Video Link (Chain Rule):** <https://tinyurl.com/bdcrsm8d>
-* **COMS Day-37 - Video Link (Introduction to CNN-1):**
+* **COMS Day-37 - Video Link (Introduction to CNN-1):** <https://tinyurl.com/mvx6tac7>
+* **COMS Day-38 - Video Link (Introduction to CNN-2):** <>
 
 <hr>
 
