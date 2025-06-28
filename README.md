@@ -49,7 +49,8 @@
 * **COMS Day-36 - Video Link (Chain Rule):** <https://tinyurl.com/bdcrsm8d>
 * **COMS Day-37 - Video Link (Introduction to CNN-1):** <https://tinyurl.com/mvx6tac7>
 * **COMS Day-38 - Video Link (Introduction to CNN-2):** <https://tinyurl.com/42mszcx4>
-* **COMS Day-39 - Video Link (Implementation of CNN-1):** <>
+* **COMS Day-39 - Video Link (Implementation of CNN-1):** <https://tinyurl.com/3d6dw8te>
+* **COMS Day-40 - Video Link (Implementation of CNN-2):** <>
 
 <hr>
 
